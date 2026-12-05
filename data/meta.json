@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:28:10.887Z",
+ "updated": "2026-12-05T12:07:18.163Z",
  "total": 5793,
  "bySource": {
   "louisesmadblog": 585,
@@ -31,27 +31,27 @@
  ],
  "lastRun": {
   "valdemarsro": {
-   "candidates": 2987,
-   "fetched": 0,
+   "candidates": 2988,
+   "fetched": 1,
    "ok": 0,
-   "animal": 0,
+   "animal": 1,
    "norecipe": 0,
    "error": 0
   },
   "madensverden": {
-   "candidates": 4885,
-   "fetched": 2,
+   "candidates": 4882,
+   "fetched": 1,
    "ok": 0,
-   "animal": 0,
-   "norecipe": 2,
+   "animal": 1,
+   "norecipe": 0,
    "error": 0
   },
   "mummum": {
-   "candidates": 3751,
-   "fetched": 49,
-   "ok": 13,
-   "animal": 14,
-   "norecipe": 20,
+   "candidates": 3753,
+   "fetched": 7,
+   "ok": 0,
+   "animal": 1,
+   "norecipe": 4,
    "error": 2
   },
   "louisesmadblog": {
